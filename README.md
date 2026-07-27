@@ -41,14 +41,18 @@ The Tax amount is 130000.0
 
 ## Future Improvements
 
-- [ ] Reduce repeated calculations using predefined slab tax variables (five_tax, ten_tax, etc.)
-- [ ] Move the final print statement outside the if-elif blocks
-- [ ] Improve code readability with better variable names
 - [ ] Display tax slab-wise breakdown
 - [ ] Format the output as currency
 - [ ] Handle invalid inputs (negative numbers, non-numeric values)
 - [ ] Support updated tax slabs through easy configuration
 - [ ] Build a GUI version using Tkinter with a real calculator interface
+
+## Completed Improvements
+
+- ✔ Used predefined slab tax variables
+- ✔ Reduced repeated calculations
+- ✔ Moved the final print statement outside conditional blocks
+- ✔ Improved code readability
 
 ## Author
 
